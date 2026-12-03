@@ -564,8 +564,18 @@
   .coaching-features{list-style:none;display:grid;gap:10px;font-size:19px;line-height:1.5;color:var(--cream-soft)}
   .coaching-features li{display:flex;align-items:baseline;gap:12px}
   .coaching-features li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--olive);transform:translateY(-3px)}
-  .coaching-link{display:inline-block;margin-top:26px;color:var(--cream);font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--hair);padding-bottom:5px}
+  .coaching-link{display:inline-block;margin-top:26px;color:var(--cream);font-size:17px;letter-spacing:.085em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--hair);padding-bottom:6px}
   .coaching-link:hover{border-color:var(--olive);color:var(--olive)}
+  /* Zielone CTA — wyróżnienie akcji na ciemnym tle bez zmiany pozostałych przycisków */
+  .prices .cta-wrap .pill,.send .pill{
+    background:#557344;color:#f8f4e9;border-color:#90a87b;
+    box-shadow:0 10px 26px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.13)}
+  .prices .cta-wrap .pill:hover,.send .pill:hover{
+    background:#668650;border-color:#b4c59f;color:#fffaf0;
+    box-shadow:0 14px 30px rgba(0,0,0,.32),0 0 16px rgba(145,182,114,.13);
+    transform:translateY(-2px)}
+  .prices .cta-wrap .pill:focus-visible,.send .pill:focus-visible{
+    outline:3px solid #c1d3a7;outline-offset:4px}
   @media(max-width:760px){.coaching{margin-top:70px;padding-top:30px}.coaching h3{text-align:left}.coaching .desc{margin:16px 0 0;text-align:left}}
   /* Odnośniki z listy usług do konkretnych pozycji cennika */
   .services .list a{color:inherit;text-decoration:none;transition:color .3s;cursor:pointer;text-underline-offset:4px}
