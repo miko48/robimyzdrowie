@@ -276,7 +276,7 @@
   .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:32%;z-index:1;pointer-events:none;background:linear-gradient(to bottom,transparent 0%,rgba(22,19,15,.18) 30%,rgba(22,19,15,.55) 65%,var(--night) 100%)}
   .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,15,0) 40%,rgba(22,19,15,.55) 75%,var(--night) 100%)}
   .photo img{width:100%;height:100%;object-fit:cover;object-position:62% 40%;display:block;
-    filter:saturate(.42) sepia(.38) contrast(1.04) brightness(.86);
+    filter:saturate(.72) sepia(.13) hue-rotate(8deg) contrast(1.04) brightness(.86);
     transform:scale(1.12);animation:settle 3.2s .2s var(--ease) forwards;will-change:transform}
   @keyframes settle{to{transform:scale(1.02)}}
 
@@ -305,7 +305,7 @@
 
   .bottom{margin-top:auto;padding-bottom:clamp(36px,7vh,70px)}
   .services{--services-gap:clamp(28px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;column-gap:var(--services-gap)}
-  .services .l{text-align:right}
+  .services .l{text-align:center;display:flex;flex-direction:column;align-items:center}
   .eyebrow{font-family:var(--display);text-transform:uppercase;color:#dbc2a0;font-size:clamp(15px,1.9vw,21px);line-height:1.15}
   .list{list-style:none;margin-top:22px;font-size:clamp(10.5px,1.15vw,12.5px);letter-spacing:.22em;text-transform:uppercase;color:var(--cream);font-weight:400;line-height:2.15}
   .hr{height:1px;background:var(--hair);max-width:560px;margin:34px auto 0;transform:scaleX(0);animation:growX 1.6s 1.6s var(--ease) forwards}
@@ -324,10 +324,10 @@
   /* czytelność listy usług na zdjęciu */
   .services .l{position:relative}
   .services .l::before{content:"";position:absolute;z-index:-1;right:-40px;top:-50px;bottom:-40px;width:min(520px,140%);
-    background:radial-gradient(ellipse at 75% 50%,rgba(16,13,10,.62) 0%,rgba(16,13,10,.35) 45%,transparent 72%);pointer-events:none;
+    background:radial-gradient(ellipse at 50% 50%,rgba(16,13,10,.62) 0%,rgba(16,13,10,.35) 45%,transparent 72%);pointer-events:none;
     -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent calc(100% - 40px + var(--services-gap) / 2));
     mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent calc(100% - 40px + var(--services-gap) / 2));}
-  .services .eyebrow,.services .list{text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.6)}
+  .services .eyebrow,.services .list{text-align:center;text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.6)}
 
   /* CTA nad zgięciem */
   .hero-cta{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-top:clamp(36px,6vh,56px)}
