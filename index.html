@@ -58,73 +58,7 @@
       "sameAs": [
         "https://www.instagram.com/robimyzdrowie/",
         "https://www.facebook.com/RobimyZdrowie"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Oferta usług Robimy Zdrowie",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "name": "Masaż relaksacyjny lub sportowy — 60 minut",
-            "price": "150",
-            "priceCurrency": "PLN",
-            "url": "https://robimyzdrowie.pl/#masaz-relaks-sport",
-            "itemOffered": {
-              "@id": "https://robimyzdrowie.pl/#usluga-masaz"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Pakiet dla zdrowia — 5 masaży",
-            "price": "500",
-            "priceCurrency": "PLN",
-            "url": "https://robimyzdrowie.pl/#pakiet-dla-zdrowia",
-            "itemOffered": {
-              "@id": "https://robimyzdrowie.pl/#usluga-masaz"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Trening indywidualny — za osobę",
-            "price": "100",
-            "priceCurrency": "PLN",
-            "url": "https://robimyzdrowie.pl/#trening-indywidualny",
-            "itemOffered": {
-              "@id": "https://robimyzdrowie.pl/#usluga-trening"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Trening grupowy — za osobę",
-            "price": "50",
-            "priceCurrency": "PLN",
-            "url": "https://robimyzdrowie.pl/#trening-grupowy",
-            "itemOffered": {
-              "@id": "https://robimyzdrowie.pl/#usluga-trening"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "1 miesiąc prowadzenia",
-            "price": "500",
-            "priceCurrency": "PLN",
-            "url": "https://robimyzdrowie.pl/#wspolpraca",
-            "itemOffered": {
-              "@id": "https://robimyzdrowie.pl/#usluga-prowadzenie"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "3 miesiące prowadzenia — promocja",
-            "price": "1200",
-            "priceCurrency": "PLN",
-            "url": "https://robimyzdrowie.pl/#wspolpraca",
-            "itemOffered": {
-              "@id": "https://robimyzdrowie.pl/#usluga-prowadzenie"
-            }
-          }
-        ]
-      }
+      ]
     },
     {
       "@type": "WebSite",
@@ -217,7 +151,7 @@
 <style>
   :root{
     --paper:#ebe6de; --ink:#2a2520; --ink-soft:#5b5249; --line:rgba(42,37,32,.32);
-    --night:#16130f; --cream:#f0e8dc; --cream-soft:rgba(240,232,220,.74); --hair:rgba(236,228,216,.22);
+    --night:#16130f; --cream:#fffaf3; --cream-soft:rgba(255,250,243,.94); --hair:rgba(236,228,216,.28);
     --gold:#b39a7e; --err:#d38a6f;
     --display:"Marcellus", "Cormorant Garamond", Georgia, serif;
     --sans:"Jost", "Helvetica Neue", Arial, sans-serif;
@@ -543,7 +477,7 @@
   .footer-contact svg{flex:none;width:17px;height:17px}
   /* Subtelne, cieple oliwkowe akcenty */
   :root{--olive:#b1b58c;--olive-dark:#626c48}
-  .hero .meta{color:var(--olive-dark)}
+  .hero .meta{color:#e4e6d5}
   .col .foot,.lab .n{color:var(--olive)}
   .footer-contact svg{color:var(--olive)}
   .opt input:focus-visible + span,.consent input:focus-visible ~ .box{outline-color:var(--olive)}
@@ -727,8 +661,8 @@
       <h3 id="oferta-masaze">Masaże</h3>
       <p class="desc">Masaż relaksacyjny lub sportowy w&nbsp;Brzozowie i&nbsp;okolicach, z&nbsp;dojazdem do klienta. Nie tracisz czasu na wychodzenie z&nbsp;domu, a&nbsp;po masażu od razu możesz odpocząć.</p>
       <ul class="rows">
-        <li id="masaz-relaks-sport"><span class="nm">Masaż relaks / sport</span><a class="pr" href="#f" data-book-service="Masaż" aria-label="Zgłoszenie na masaż relaksacyjny lub sportowy – 150 zł za 60 minut">150 zł<small>/ 60 min</small></a><span class="nt">Pełna godzina masażu</span></li>
-        <li id="pakiet-dla-zdrowia"><span class="nm">Pakiet dla zdrowia</span><a class="pr" href="#f" data-book-service="Masaż" aria-label="Zgłoszenie na pakiet dla zdrowia – 500 zł za 5 masaży">500 zł<small>/ 5 masaży</small></a><span class="nt">100 zł za każdy masaż</span></li>
+        <li id="masaz-relaks-sport"><span class="nm">Masaż relaks / sport</span><span class="nt">Pełna godzina masażu</span></li>
+        <li id="pakiet-dla-zdrowia"><span class="nm">Pakiet dla zdrowia</span><span class="nt">Pełny pakiet wspierający regenerację i&nbsp;dobre samopoczucie.</span></li>
       </ul>
       <p class="foot">Dojazd do klienta na terenie powiatu brzozowskiego w&nbsp;cenie</p>
     </div>
@@ -736,8 +670,8 @@
       <h3 id="oferta-treningi">Treningi</h3>
       <p class="desc">Trening personalny w&nbsp;Brzozowie i&nbsp;okolicach, z&nbsp;użyciem własnego ciała, gum oporowych, kół gimnastycznych i&nbsp;rollera. Większa swoboda ruchu, mobilność, siła, prewencja kontuzji i&nbsp;zdrowa pewność siebie na co dzień.</p>
       <ul class="rows">
-        <li id="trening-indywidualny"><span class="nm">Indywidualny</span><a class="pr" href="#f" data-book-service="Trening personalny" aria-label="Zgłoszenie na trening indywidualny – 100 zł za osobę">100 zł<small>/ osoba</small></a><span class="nt">Dostosowany do potrzeb i&nbsp;możliwości</span></li>
-        <li id="trening-grupowy"><span class="nm">Grupowy</span><a class="pr" href="#f" data-book-service="Trening personalny" aria-label="Zgłoszenie na trening grupowy – 50 zł za osobę">50 zł<small>/ osoba</small></a><span class="nt">Prowadzenie zbiorowych treningów</span></li>
+        <li id="trening-indywidualny"><span class="nm">Indywidualny</span><span class="nt">Dostosowany do potrzeb i&nbsp;możliwości.</span></li>
+        <li id="trening-grupowy"><span class="nm">Grupowy</span><span class="nt">Prowadzenie zbiorowych treningów.</span></li>
       </ul>
       <p class="foot">Sesja 1,5 h · rozgrzewka → trening → wyciszenie</p>
     </div>
@@ -746,10 +680,6 @@
   <div class="col coaching rv" id="wspolpraca">
     <h3>Współpraca i&nbsp;prowadzenie</h3>
     <p class="desc">Indywidualne prowadzenie dla osób, które chcą świadomie zadbać o&nbsp;swoje zdrowie, sprawność i&nbsp;rozwój. Wspólnie pracujemy nad treningiem, mobilnością, nawykami i&nbsp;podejściem do życia. Nie tylko plan treningowy, ale realne wsparcie w&nbsp;procesie stawania się lepszą wersją siebie. Do współpracy podchodzę poważnie i&nbsp;zależy mi na Twoich postępach.</p>
-    <ul class="rows">
-      <li><span class="nm">1 miesiąc</span><a class="pr" href="#f" data-book-service="Współpraca" aria-label="Zgłoszenie na współpracę na 1 miesiąc – 500 zł">500 zł</a></li>
-      <li><span class="nm">3 miesiące · promocja</span><a class="pr" href="#f" data-book-service="Współpraca" aria-label="Zgłoszenie na współpracę na 3 miesiące – 1200 zł">1200 zł</a><span class="nt coaching-saving">400 zł za miesiąc.</span></li>
-    </ul>
     <div class="coaching-details">
       <h4>W&nbsp;ramach współpracy</h4>
       <ul class="coaching-features">
